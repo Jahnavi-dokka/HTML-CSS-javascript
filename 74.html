@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<head>
+    <title>Math Object Example</title>
+</head>
+<body>
+       <h3>24B11CS106</h3>
+       <h2>Math Object Example</h2>
+       <p id="output"></p>
+    <script>
+       //Math object properties
+        let pivalue=Math.PI;
+        let evalue=Math.E;
+        let sqrt2value=Math.SQRT2;
+        //Math object Methods
+         let sqrtresult=Math.sqrt(16);
+         let powerresult=Math.pow(2,5);
+         let absresult=Math.abs(-25);
+         let roundresult=Math.round(4.7);
+         let ceilresult=Math.ceil(4.2);
+         let floorresult=Math.floor(4.8);
+         let randomresult=Math.random();
+         let maxresult=Math.max(3,9,2,15,7);
+         let minresult=Math.min(3,9,2,15,7);
+       //Display results
+        document.getElementById("output").innerHTML=
+         "<b>properties:</b><br>"+
+         "PI: " + pivalue + "<br>" +
+         "E: " + evalue + "<br>" +
+         "SQRT2: " + sqrt2value + "<br><br>" +
+         "<b>Methods:</b><br>" +
+         "Square Root of 16: " + sqrtresult + "<br>" +
+         "2^5 (Power): " + powerresult + "<br>" +
+         "Absolute of -25: " + absresult + "<br>" +
+         "Round(4.7): " + roundresult + "<br>" +
+         "Ceil(4.2): " + ceilresult + "<br>" +
+         "Floor(4.8): " + floorresult + "<br>" +
+         "Random Number (0-1): " + randomresult + "<br>" +
+         "Max(3,9,2,15,7): " + maxresult + "<br>" +
+         "Min(3,9,2,15,7): " + minresult;
+      </script>
+ </body>
+</html>
+

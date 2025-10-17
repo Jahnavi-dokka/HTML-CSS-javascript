@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Voter Eligibility checker</title>
+    <style>
+      body{
+        font-family: Arial,sans-serif;
+        padding: 20px;
+      }
+      table{
+        border-collapse: collapse;
+        width:50%;
+        margin-top: 20px;
+      }
+      th,td{
+        border: 1px solid #333;
+        padding: 20px;
+        text-align: center;
+      }
+th{
+background-color:pink
+}
+    </style>
+</head>   
+<body>
+    <h3>24B11CS106</h3>
+    <h1> Voter Eligibility checker</h1>
+    <button onclick="checkvoter()">Check Eligibility </button>
+    <div id="result"></div>
+    <script>
+        function checkvoter()
+        {
+            const name=prompt("Enter Name");
+            const age=prompt("Enter Age");
+            if(name===null || age===null || name.trim()==="" || isNaN(age)){
+                alert("Invalid. Try again Later");
+                return;
+            }
+
+            const ageNum=parseInt(age);
+            const eligibility = ageNum >=18 ? "Eligibility to Vote" : "Not Eligible to Vote";
+
+            const tableHTML =`
+            <table>
+                <tr>
+                    <th>Name</th>
+                    <th>Age</th>
+                    <th>Eligibility</th>
+                </tr>
+                <tr> 
+                    <td>${name}</td>
+                    <td>${ageNum}</td>
+                    <td>${eligibility}</td>
+                </tr>
+            </table> 
+        ` ;  
+         document.getElementById("result").innerHTML=tableHTML;
+        }
+    </script>     
+</body>
+</html>
